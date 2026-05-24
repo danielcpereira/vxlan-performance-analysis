@@ -5,6 +5,10 @@ Overlay Networks in a Single-Host Virtualized Environment", submitted for
 the Edge and Cloud Virtualization course (DEI/FCTUC, 2025/2026).
 
 The evaluation compares VXLAN overlay traffic against direct (non-encapsulated)
-traffic across six research questions: TCP baseline overhead, TCP vs UDP,
-segment size impact, MTU and Jumbo Frames, parallel stream scalability,
-and CPU/NIC offload sensitivity.
+traffic across six research questions: 
+- TCP baseline overhead,
+- TCP vs UDP,
+- Segment size impact,
+- MTU and Jumbo Frames,
+- Parallel stream scalability,
+- CPU/NIC offload sensitivity.
