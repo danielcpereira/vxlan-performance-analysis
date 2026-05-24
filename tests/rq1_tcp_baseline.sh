@@ -4,7 +4,7 @@
 
 SERVIDOR_DIRETO="192.168.0.100"
 SERVIDOR_VXLAN="10.0.0.1"
-DIR=~/testes/rq1
+DIR=~/results/rq1
 REPS=5
 DURACAO=30
 
