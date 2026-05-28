@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 plot_rq5.py
-RQ5: Parallel Stream Scalability — bar chart for IEEE paper
+RQ5: Parallel Stream Scalability - bar chart for IEEE paper
 Grayscale version for print-friendly IEEE document
 """
 
